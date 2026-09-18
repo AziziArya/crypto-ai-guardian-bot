@@ -1,0 +1,25 @@
+# Environment / secrets
+.env
+.env.*
+!examples/example-config.env
+*.pem
+*.key
+
+# n8n local runtime artifacts
+.n8n/
+n8n-export/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Node (in case of companion scripts)
+node_modules/
