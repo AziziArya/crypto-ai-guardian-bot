@@ -1,4 +1,27 @@
-# Crypto AI Guardian Bot V2
+<div align="center">
+
+# 🛡️ Crypto AI Guardian Bot V2
+
+**A Telegram crypto assistant built entirely in n8n:** a GPT agent that answers market questions with live CoinGecko data,
+plus alerts, AI-scored signals, whale detection and a daily briefing — with Google Sheets as the data store.
+
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?logo=telegram&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT-412991?logo=openai&logoColor=white)
+
+<img src="docs/social-preview.png" alt="Crypto AI Guardian Bot V2 — overview" width="760">
+
+</div>
+
+## ✨ At a glance
+
+| | |
+|---|---|
+| **Bot** | LangChain agent on GPT, live CoinGecko data, remembers user preferences |
+| **Engine** | one master schedule: alerts, signal scan, whale scan, API health check, daily briefing |
+| **Safety** | input guardrails against prompt injection, scam bait and illegal requests |
+| **Ops** | central error logging to Google Sheets |
 
 An n8n automation that runs a Telegram-based crypto market assistant with AI-driven signal detection, price/percentage/crash alerts, whale-activity scanning, and a daily market briefing — all backed by Google Sheets as the data store.
 
@@ -162,3 +185,7 @@ See `docs/setup.md` for detailed, node-by-node configuration instructions and `d
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+---
+
+**Arya Azizi** — AI & ML engineer · [aryahub.ir](https://aryahub.ir) · [GitHub](https://github.com/AziziArya) — if this project is useful to you, a ⭐ helps others find it.
